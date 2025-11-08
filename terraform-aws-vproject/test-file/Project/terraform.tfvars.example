@@ -1,0 +1,26 @@
+# VPC and Subnet CIDR Blocks
+vpc_cidr          = "10.0.0.0/16"
+pub_subnet1_cidr  = "10.0.1.0/24"
+pub_subnet2_cidr  = "10.0.2.0/24"
+priv_subnet1_cidr = "10.0.3.0/24"
+priv_subnet2_cidr = "10.0.4.0/24"
+
+# Common tags applied to ALL resources
+common_tags = {
+  Environment = "production"
+  ManagedBy   = "Terraform"
+  Project     = "VPC-Setup"
+  Owner       = "DevOps-Team"
+  CostCenter  = "Engineering"
+}
+
+# Resource-specific Name tags
+resource_tags = {
+  vpc          = "production-vpc"
+  pub_subnet1  = "production-public-subnet-1"
+  pub_subnet2  = "production-public-subnet-2"
+  priv_subnet1 = "production-private-subnet-1"
+  priv_subnet2 = "production-private-subnet-2"
+  igw          = "production-internet-gateway"
+  public_rt    = "production-public-route-table"
+}

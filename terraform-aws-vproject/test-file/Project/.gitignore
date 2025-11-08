@@ -1,0 +1,52 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Environment variable files (keep examples)
+*.tfvars
+!dev.tfvars.example
+!staging.tfvars.example
+!prod.tfvars.example
+
+# Sensitive data
+*.pem
+*.key
+*.cer
+*.crt
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.backup
+*.bak
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
